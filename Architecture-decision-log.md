@@ -12,7 +12,7 @@
 
 The include global config allows additional options and tasks to be loaded from other files. This includes the `env` and `envfile` global options, which then have to be prioritised in some way relative to other sources of environment variables.
 
-### Decisions: 
+### Decisions
 
 1. `env` and `envfile` options are merged across all files, and then applied to all tasks the same
    - This means tasks defined in the same file as a global `env` object will still use environment variables from the root tasks file with higher precedence
