@@ -10,7 +10,7 @@
 
 ### Context
 
-The include global config allows additional options and tasks to be loaded from other files. This includes the `env` and `envfile` global options, which then have to be prioritised in some way relative to other sources of environment variables.
+The `include` global config allows additional options and tasks to be loaded from other files. This includes the `env` and `envfile` global options, which then have to be prioritised in some way relative to other sources of environment variables.
 
 ### Decisions
 
