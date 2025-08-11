@@ -1,6 +1,6 @@
 The following is an extract from notes I took as part of the [refactor of how IO is implemented](https://github.com/nat-n/poethepoet/pull/304) to support task level verbosity, which may serve as a useful reference in future.
 
-### There are three kinds of output from poethepoet:
+### Different kinds of output:
 
 1. Output from poe for displaying docs, this should normally go to stdout
 2. Output from poe when running tasks, this should normally go to stderr
